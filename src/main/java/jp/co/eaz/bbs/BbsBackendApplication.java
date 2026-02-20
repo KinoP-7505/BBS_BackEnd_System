@@ -1,4 +1,4 @@
-package jp.co.eaz.todo_handson1;
+package jp.co.eaz.bbs;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
