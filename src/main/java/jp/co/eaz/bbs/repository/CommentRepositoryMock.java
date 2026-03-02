@@ -6,7 +6,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-import jp.co.eaz.bbs.model.BbsComment;
+import jp.co.eaz.bbs.model.BbsCommentDetail;
 
 /**
  * テストコメントデータを受け取るモッククラス
@@ -14,9 +14,9 @@ import jp.co.eaz.bbs.model.BbsComment;
 public class CommentRepositoryMock {
     
     // モックメソッド（static）
-    public static List<BbsComment> mockGetBbsCommentList() {
+    public static List<BbsCommentDetail> mockGetBbsCommentList() {
         
-        List<BbsComment> list = new ArrayList<BbsComment>();
+        List<BbsCommentDetail> list = new ArrayList<BbsCommentDetail>();
         
         //設定データ（固定値）
         String [][] matrix = {
@@ -32,7 +32,7 @@ public class CommentRepositoryMock {
         
         Long id = (long) 0; //(int)0をLong型にキャストして設定
         for (String[] row: matrix) {
-            BbsComment data = new BbsComment();
+            BbsCommentDetail data = new BbsCommentDetail();
             // idを設定（設定前にインクリメント）
             data.setId(++id);
             // ユーザを設定
@@ -43,7 +43,7 @@ public class CommentRepositoryMock {
             // コメントを設定
             data.setContent(row[1]);
             // 作成日を設定
-            data.setCreated_at(OffsetDateTime.now());
+            data.setCreatedAt(OffsetDateTime.now());
             // listに設定
             list.add(data);
         }

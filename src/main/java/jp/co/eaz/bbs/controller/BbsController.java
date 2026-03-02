@@ -11,7 +11,7 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 import jp.co.eaz.bbs.dto.BbsCommentResponse;
-import jp.co.eaz.bbs.model.BbsComment;
+import jp.co.eaz.bbs.model.BbsCommentDetail;
 import jp.co.eaz.bbs.service.CommentService;
 
 
@@ -33,9 +33,10 @@ public class BbsController {
         
             BbsCommentResponse res = new BbsCommentResponse();
             
-            List<BbsComment> list = commentService.getBbsCommentList();
+            List<BbsCommentDetail> list = commentService.getBbsCommentList();
             res.setBbsComentList(list);
             res.setCommentCount((long)list.size());
+            
             
             return ResponseEntity.status(HttpStatus.OK).body(res);
         }

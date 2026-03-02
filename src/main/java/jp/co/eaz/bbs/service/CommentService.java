@@ -2,13 +2,13 @@ package jp.co.eaz.bbs.service;
 
 import java.util.List;
 
-import jp.co.eaz.bbs.model.BbsComment;
+import jp.co.eaz.bbs.model.BbsCommentDetail;
 
 public interface CommentService {
     
     /**
      * Commentリスト取得
      */
-    public List<BbsComment> getBbsCommentList();
+    public List<BbsCommentDetail> getBbsCommentList();
 
 }

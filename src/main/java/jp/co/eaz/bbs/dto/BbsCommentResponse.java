@@ -2,11 +2,11 @@ package jp.co.eaz.bbs.dto;
 
 import java.util.List;
 
-import jp.co.eaz.bbs.model.BbsComment;
+import jp.co.eaz.bbs.model.BbsCommentDetail;
 import lombok.Data;
 
 @Data
 public class BbsCommentResponse {
-    public List<BbsComment> bbsComentList;
+    public List<BbsCommentDetail> bbsComentList;
     public Long commentCount;
 }
